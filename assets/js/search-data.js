@@ -71,7 +71,12 @@ ninja.data = [{
             },},{id: "news-spent-a-productive-weekend-in-the-field-co-teaching-restoration-ecology-for-undergraduate-and-postgraduate-jcu-students",
           title: 'Spent a productive weekend in the field co-teaching Restoration Ecology for undergraduate and...',
           description: "",
-          section: "News",},{id: "projects-seasonal-forest-dynamics-along-environmental-gradients",
+          section: "News",},{id: "news-successfully-passed-my-pre-completion-seminar-one-step-closer-to-thesis-submission",
+          title: 'Successfully passed my pre-completion seminar! One step closer to thesis submission 🎉',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/2026-12-03/";
+            },},{id: "projects-seasonal-forest-dynamics-along-environmental-gradients",
           title: 'Seasonal forest dynamics along environmental gradients',
           description: "Undergraduate and master&#39;s research (2016-2020)",
           section: "Projects",handler: () => {
